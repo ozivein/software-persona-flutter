@@ -1,0 +1,20 @@
+name: mini_katalog
+description: "Flutter ile, harici paket kullanmadan geliştirilmiş mini ürün kataloğu ve sepet uygulaması."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+# Yalnızca Flutter SDK kullanılır; pub.dev'den hiçbir üçüncü parti paket eklenmemiştir.
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
